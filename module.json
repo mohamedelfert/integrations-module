@@ -1,0 +1,15 @@
+{
+    "name": "Integrations",
+    "alias": "integrations",
+    "description": "",
+    "keywords": [],
+    "active": 1,
+    "order": 0,
+    "providers": [
+        "Modules\\Integrations\\Providers\\IntegrationsServiceProvider",
+        "Modules\\Integrations\\Providers\\IntegrationsEventServiceProvider"
+    ],
+    "aliases": {},
+    "files": [],
+    "requires": []
+}

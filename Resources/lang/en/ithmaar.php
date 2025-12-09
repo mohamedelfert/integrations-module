@@ -1,0 +1,28 @@
+<?php
+
+return [
+    'create_offer' => 'Create Offer',
+    'create_new_offer' => 'Create New Offer',
+    'save' => 'Save',
+    'apply' => 'Apply',
+    'cancel' => 'Cancel',
+    'item' => 'Item',
+    'value' => 'Value',
+    'create_request' => 'Create Request',
+    'offer_calculator' => 'Offer Calculator',
+    'calculation_mode' => 'Calculation Mode',
+    'downpayment_type' => 'Down Payment Type',
+    'principal' => 'Principal',
+    'down_payment' => 'Down Payment',
+    'installment_amount' => 'Installment Amount',
+    'monthly_income' => 'Monthly Income',
+    'monthly_debits' => 'Monthly Debits',
+    'tenure' => 'Tenure',
+    'customer_name' => 'Customer Name',
+    'nationality' => 'Nationality',
+    'identifier_type' => 'Identifier Type',
+    'identity_number' => 'Identity Number',
+    'erp_create_customer' => 'ERP: Create Customer',
+    'type' => 'Type',
+    'next' => 'Next',
+];

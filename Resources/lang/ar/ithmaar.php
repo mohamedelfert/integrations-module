@@ -1,0 +1,28 @@
+<?php
+
+return [
+    'create_offer' => 'اضافة عرض',
+    'create_new_offer' => 'اضافة عرض جديد',
+    'save' => 'حفظ',
+    'apply' => 'تنفيذ',
+    'cancel' => 'الغاء',
+    'item' => 'الوحدة',
+    'value' => 'القيمة',
+    'create_request' => 'اضافة طلب',
+    'offer_calculator' => 'حساب العرض',
+    'calculation_mode' => 'طريقة الحساب',
+    'downpayment_type' => 'نوع المقدم',
+    'principal' => 'Principal',
+    'down_payment' => 'المقدم',
+    'installment_amount' => 'قيمة القسط',
+    'monthly_income' => 'الدخل الشهري',
+    'monthly_debits' => 'الخصومات الشهرية',
+    'tenure' => 'الحيازة',
+    'customer_name' => 'اسم العميل',
+    'nationality' => 'الجنسية',
+    'identifier_type' => 'نوع الهوية',
+    'identity_number' => 'رقم الهوية',
+    'erp_create_customer' => 'ERP: عميل جديد',
+    'type' => 'النوع',
+    'next' => 'التالي',
+];

@@ -1,0 +1,25 @@
+{
+    "name": "8WORXCRM/integrations",
+    "description": "",
+    "authors": [
+        {
+            "name": "Mohamed Alansary",
+            "email": "cod3r30@gmail.com"
+        }
+    ],
+    "extra": {
+        "laravel": {
+            "providers": [
+                "Modules\\Integrations\\Providers\\IntegrationsServiceProvider"
+            ],
+            "aliases": {
+                
+            }
+        }
+    },
+    "autoload": {
+        "psr-4": {
+            "Modules\\Integrations\\": ""
+        }
+    }
+}
